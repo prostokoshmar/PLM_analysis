@@ -1,0 +1,37 @@
+# Large media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.gif
+
+# Output folders with generated large files
+output/
+domain_output/
+binary_threshold_output/
+*_multi_separate.png
+
+# Large data files
+*.hdf5
+*.h5
+*.npy
+*.npz
+*.pkl
+*.bin
+*.csv
+*.txt
+# macOS
+.DS_Store
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+venv/
+.venv/
+# IDE
+.idea/
+.vscode/
+
